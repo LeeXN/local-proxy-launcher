@@ -1,4 +1,4 @@
-param([string]$OutputPath = (Join-Path $PSScriptRoot 'dist\MyProxyer.exe'))
+param([string]$OutputPath = (Join-Path $PSScriptRoot 'dist\LocalProxyLauncher.exe'))
 
 $ErrorActionPreference = 'Stop'
 
@@ -11,5 +11,5 @@ New-Item -ItemType Directory -Force -Path (Split-Path $output) | Out-Null
     /reference:System.Windows.Forms.dll /reference:System.Drawing.dll `
     (Join-Path $PSScriptRoot 'src\Launcher.cs') (Join-Path $PSScriptRoot 'src\LauncherForm.cs')
 if ($LASTEXITCODE -ne 0) {
-    throw 'MyProxyer compilation failed.'
+    throw 'Local Proxy Launcher compilation failed.'
 }

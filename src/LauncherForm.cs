@@ -4,6 +4,9 @@ using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
 
+[assembly: System.Reflection.AssemblyTitle("Local Proxy Launcher")]
+[assembly: System.Reflection.AssemblyProduct("Local Proxy Launcher")]
+
 internal sealed class LauncherForm : Form
 {
     private readonly ComboBox apps = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, AccessibleName = "程序" };
@@ -42,7 +45,7 @@ internal sealed class LauncherForm : Form
             loadError = "无法读取已保存的设置。当前使用默认设置。";
         }
 
-        Text = "MyProxyer · 应用代理启动器";
+        Text = "Local Proxy Launcher";
         Icon = SystemIcons.Application;
         AutoScaleMode = AutoScaleMode.Dpi;
         Font = new Font("Microsoft YaHei UI", 10F);

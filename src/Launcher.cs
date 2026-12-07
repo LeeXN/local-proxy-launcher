@@ -30,6 +30,7 @@ public sealed class LauncherSettings
     public int SelectedIndex { get; set; }
     public List<AppProfile> Profiles { get; set; }
 
+    // Read profiles saved by versions released as MyProxyer.
     private static readonly string ConfigFile = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MyProxyer", "settings.xml");
     private static readonly XmlSerializer Serializer = new XmlSerializer(typeof(LauncherSettings));
